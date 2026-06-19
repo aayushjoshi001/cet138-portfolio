@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CET138 ePortfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="nav-name">My Portfolio</div>
+  <a href="#fullstack">Full Stack</a>
+  <a href="#html">HTML</a>
+  <a href="#css">CSS</a>
+  <a href="#bootstrap">Bootstrap</a>
+  <a href="#javascript">JavaScript</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="hero-eyebrow">CET138 — Full Stack Development</span>
+  <h1>Learning to build<br><em>the whole thing</em></h1>
+  <p>
+    This is my ePortfolio for CET138. I've put together examples and explanations for each
+    topic we've covered — HTML, CSS, Bootstrap, and JavaScript — plus a bit on what full
+    stack development actually means. All the demos work, so feel free to click around.
+  </p>
+  <a href="#fullstack" class="hero-btn">Jump in →</a>
+  <hr class="hero-divider">
+</div>
+
+
+<!-- ================================================ -->
+<!-- SECTION 1: FULL STACK DEVELOPMENT                -->
+<!-- ================================================ -->
+<section id="fullstack">
+  <div class="section-label">01</div>
+  <h2 class="section-title">Full Stack Development<small>What it actually means</small></h2>
+
+  <div class="cols-2 fade-up">
+    <div class="prose">
+      <p>Before this module I thought "full stack" just meant someone who knew a bit of everything. It's actually more specific — it means being able to work across <strong>every layer</strong> of a web application, from what users see on screen all the way down to how data gets stored in a database.</p>
+      <p>The front end is built with <strong>HTML, CSS and JavaScript</strong> — basically everything the browser renders. The back end sits on a server and handles things like logins, processing form data, and talking to the database. Languages like Node.js or Python are used there.</p>
+      <p>What I find genuinely useful about understanding the full stack is that you can follow a piece of data all the way through an app — from someone clicking a button, to a server receiving that request, to it being saved and sent back. Nothing is a black box anymore.</p>
+    </div>
+    <div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-label">Client Side</div>
+          <div class="tl-title">Front End</div>
+          <div class="tl-desc">This is what people see and click on. HTML gives the page structure, CSS makes it look good, and JavaScript makes things respond when you interact. React and Vue are popular frameworks built on top of this.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-label">Server Side</div>
+          <div class="tl-title">Back End</div>
+          <div class="tl-desc">Lives on a server and deals with logic the user never sees — checking passwords, processing orders, fetching data. It sends responses back to the front end via APIs.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-label">Persistence</div>
+          <div class="tl-title">Database</div>
+          <div class="tl-desc">Where all the data actually lives. SQL databases like MySQL work great for structured data with clear relationships. MongoDB is more flexible — good when data doesn't have a fixed shape.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stack-layers fade-up" style="margin-top:40px;">
+    <p style="font-size:13px; color:#999; margin-bottom:8px;">Hover each layer ↓</p>
+    <div class="layer">
+      <div class="layer-dot dot-fe"></div>
+      <div class="layer-name">🎨 Presentation</div>
+      <div class="layer-tech">HTML · CSS · Bootstrap · JavaScript · React · Vue</div>
+      <div class="layer-badge">Front End</div>
+    </div>
+    <div class="layer">
+      <div class="layer-dot dot-be"></div>
+      <div class="layer-name">⚙️ Application</div>
+      <div class="layer-tech">Node.js · Express · Python · Flask · Django · REST APIs</div>
+      <div class="layer-badge">Back End</div>
+    </div>
+    <div class="layer">
+      <div class="layer-dot dot-db"></div>
+      <div class="layer-name">🗄️ Data</div>
+      <div class="layer-tech">PostgreSQL · MySQL · MongoDB · Redis · SQLite</div>
+      <div class="layer-badge">Database</div>
+    </div>
+    <div class="layer">
+      <div class="layer-dot dot-ops"></div>
+      <div class="layer-name">☁️ Infrastructure</div>
+      <div class="layer-tech">AWS · Vercel · Docker · GitHub Actions · Nginx</div>
+      <div class="layer-badge">DevOps</div>
+    </div>
+  </div>
+
+  <div class="cols-3 fade-up" style="margin-top:40px;">
+    <div class="card">
+      <div class="card-eyebrow">What I've learnt</div>
+      <h3>Front End</h3>
+      <p>This is where I've spent most of my time — writing HTML that actually makes sense, CSS that doesn't break on mobile, and JavaScript that responds to user actions.</p>
+      <div class="tags">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">Bootstrap</span>
+        <span class="tag">JavaScript</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-eyebrow">Building towards</div>
+      <h3>Back End</h3>
+      <p>I'm still getting comfortable here but I understand how servers receive requests, run logic, and send responses. Routing and connecting to a database are starting to click.</p>
+      <div class="tags">
+        <span class="tag">Node.js</span>
+        <span class="tag">Express</span>
+        <span class="tag">REST API</span>
+        <span class="tag">Auth</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-eyebrow">Also learning</div>
+      <h3>Databases</h3>
+      <p>I've worked with MySQL and understand the basics — creating tables, writing queries, linking data with foreign keys. Getting the schema right from the start matters a lot.</p>
+      <div class="tags">
+        <span class="tag">SQL</span>
+        <span class="tag">MongoDB</span>
+        <span class="tag">CRUD</span>
+        <span class="tag">ORM</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================ -->
+<!-- SECTION 2: HTML                                  -->
+<!-- ================================================ -->
+<section id="html">
+  <div class="section-label">02</div>
+  <h2 class="section-title">HTML<small>Structure before everything else</small></h2>
+
+  <div class="cols-2 fade-up">
+    <div class="prose">
+      <p>HTML is the first thing you write and it's easy to underestimate. It's not just slapping content into <code>&lt;div&gt;</code> tags — good HTML uses the <strong>right element for the job</strong>. A button should be a <code>&lt;button&gt;</code>, not a styled div with a click handler. Navigation should be a <code>&lt;nav&gt;</code>, not just another container.</p>
+      <p>This is what semantic HTML5 is about. Tags like <code>&lt;header&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code> don't just describe what something looks like — they describe what it <strong>means</strong>. Screen readers rely on this. Search engines too.</p>
+
+      <div class="code-wrap">
+        <div class="code-header">
+          <div class="code-dot"></div>
+          <div class="code-dot"></div>
+          <div class="code-dot"></div>
+          <span class="code-lang">HTML5</span>
+        </div>
+        <pre><span class="com">&lt;!-- Semantic page structure --&gt;</span>
+<span class="htag">&lt;header&gt;</span>
+  <span class="htag">&lt;nav&gt;</span>
+    <span class="htag">&lt;a</span> <span class="attr">href</span>=<span class="str">"/"</span><span class="htag">&gt;</span>Home<span class="htag">&lt;/a&gt;</span>
+    <span class="htag">&lt;a</span> <span class="attr">href</span>=<span class="str">"/about"</span><span class="htag">&gt;</span>About<span class="htag">&lt;/a&gt;</span>
+  <span class="htag">&lt;/nav&gt;</span>
+<span class="htag">&lt;/header&gt;</span>
+
+<span class="htag">&lt;main&gt;</span>
+  <span class="htag">&lt;article&gt;</span>
+    <span class="htag">&lt;h1&gt;</span>Page Title<span class="htag">&lt;/h1&gt;</span>
+    <span class="htag">&lt;p&gt;</span>Content here...<span class="htag">&lt;/p&gt;</span>
+  <span class="htag">&lt;/article&gt;</span>
+  <span class="htag">&lt;aside&gt;</span>Sidebar<span class="htag">&lt;/aside&gt;</span>
+<span class="htag">&lt;/main&gt;</span>
+
+<span class="htag">&lt;footer&gt;</span>
+  <span class="htag">&lt;p&gt;</span>&amp;copy; 2024<span class="htag">&lt;/p&gt;</span>
+<span class="htag">&lt;/footer&gt;</span></pre>
+      </div>
+    </div>
+
+    <div>
+      <p style="font-size:13px; color:#999; margin-bottom:10px;">What the code above actually renders:</p>
+      <div class="demo-wrap">
+        <div class="demo-bar">
+          <div class="code-dot" style="background:#ff5f57"></div>
+          <div class="code-dot" style="background:#febc2e"></div>
+          <div class="code-dot" style="background:#28c840"></div>
+          <span>browser output</span>
+        </div>
+        <div class="demo-content">
+          <div class="html-render">
+            <h1>My First Webpage</h1>
+            <p>This paragraph uses the <strong>&lt;p&gt;</strong> tag. The browser adds spacing automatically — no CSS needed yet.</p>
+            <h2>Links &amp; Lists</h2>
+            <ul>
+              <li>HTML gives the page <strong>structure</strong></li>
+              <li>CSS handles how it <strong>looks</strong></li>
+              <li>JS controls what it <strong>does</strong></li>
+            </ul>
+            <p style="margin-top:10px;">Visit: <a href="#">example.com</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cols-3 fade-up" style="margin-top:40px;">
+    <div class="card">
+      <div class="card-eyebrow">HTML Element</div>
+      <h3>Tables</h3>
+      <div class="demo-wrap" style="margin-top:12px;">
+        <div class="demo-content" style="padding:14px;">
+          <div class="html-render">
+            <table>
+              <tr><th>Tag</th><th>Purpose</th></tr>
+              <tr><td>&lt;table&gt;</td><td>Container</td></tr>
+              <tr><td>&lt;tr&gt;</td><td>Table row</td></tr>
+              <tr><td>&lt;th&gt;</td><td>Header cell</td></tr>
+              <tr><td>&lt;td&gt;</td><td>Data cell</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-eyebrow">HTML Element</div>
+      <h3>Forms</h3>
+      <div class="demo-wrap" style="margin-top:12px;">
+        <div class="demo-content" style="padding:14px;">
+          <div class="html-render">
+            <form onsubmit="return false;">
+              <input type="text" placeholder="Your name">
+              <input type="email" placeholder="Email address">
+              <textarea placeholder="Message..." style="padding:7px;border:1px solid #ccc;font-family:sans-serif;font-size:13px;resize:none;height:52px;width:100%;border-radius:4px;"></textarea>
+              <button type="button">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-eyebrow">HTML5 Feature</div>
+      <h3>Semantic Tags</h3>
+      <p style="margin-bottom:0;">These are the elements I try to use instead of stacking divs everywhere. They tell the browser — and anyone reading the code — what each part of the page actually is.</p>
+      <div class="sem-tags">
+        <span class="sem-tag">&lt;header&gt;</span>
+        <span class="sem-tag">&lt;nav&gt;</span>
+        <span class="sem-tag">&lt;main&gt;</span>
+        <span class="sem-tag">&lt;article&gt;</span>
+        <span class="sem-tag">&lt;aside&gt;</span>
+        <span class="sem-tag">&lt;footer&gt;</span>
+        <span class="sem-tag">&lt;section&gt;</span>
+        <span class="sem-tag">&lt;figure&gt;</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="fade-up" style="margin-top:28px;">
+    <div class="code-wrap">
+      <div class="code-header">
+        <div class="code-dot"></div>
+        <div class="code-dot"></div>
+        <div class="code-dot"></div>
+        <span class="code-lang">HTML5 — useful input types</span>
+      </div>
+      <pre><span class="com">&lt;!-- HTML5 input types — the browser handles validation automatically --&gt;</span>
+<span class="htag">&lt;input</span> <span class="attr">type</span>=<span class="str">"email"</span>   <span class="attr">placeholder</span>=<span class="str">"Email"</span><span class="htag">&gt;</span>
+<span class="htag">&lt;input</span> <span class="attr">type</span>=<span class="str">"number"</span>  <span class="attr">min</span>=<span class="str">"0"</span> <span class="attr">max</span>=<span class="str">"100"</span><span class="htag">&gt;</span>
+<span class="htag">&lt;input</span> <span class="attr">type</span>=<span class="str">"date"</span><span class="htag">&gt;</span>
+<span class="htag">&lt;input</span> <span class="attr">type</span>=<span class="str">"range"</span>   <span class="attr">min</span>=<span class="str">"0"</span> <span class="attr">max</span>=<span class="str">"10"</span><span class="htag">&gt;</span>
+
+<span class="com">&lt;!-- data-* attributes — useful for passing values to JavaScript --&gt;</span>
+<span class="htag">&lt;div</span> <span class="attr">data-user-id</span>=<span class="str">"42"</span> <span class="attr">data-role</span>=<span class="str">"admin"</span><span class="htag">&gt;</span>...<span class="htag">&lt;/div&gt;</span></pre>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================ -->
+<!-- SECTION 3: CSS                                   -->
+<!-- ================================================ -->
+<section id="css">
+  <div class="section-label">03</div>
+  <h2 class="section-title">CSS<small>Making it look like something</small></h2>
+
+  <div class="cols-2 fade-up">
+    <div class="prose">
+      <p>CSS is where the page stops looking like a Word document from 1998. It controls everything visual — colours, fonts, spacing, layout — and the "cascading" part means styles can be inherited from parent elements or overridden further down. Once that clicks, a lot of weird CSS behaviour starts making sense.</p>
+      <p>The two layout systems I use most are <strong>Flexbox</strong> (great for rows and columns of items) and <strong>CSS Grid</strong> (better when you need two-dimensional control). I also store repeated values like colours in custom properties so I only have to change them in one place.</p>
+
+      <div class="code-wrap">
+        <div class="code-header">
+          <div class="code-dot"></div>
+          <div class="code-dot"></div>
+          <div class="code-dot"></div>
+          <span class="code-lang">CSS3</span>
+        </div>
+        <pre><span class="com">/* CSS custom properties — change once, update everywhere */</span>
+<span class="htag">:root</span> {
+  <span class="prop">--primary</span>: <span class="val">#d4a853</span>;
+  <span class="prop">--spacing</span>: <span class="val">1rem</span>;
+}
+
+<span class="com">/* Flexbox layout */</span>
+<span class="htag">.container</span> {
+  <span class="prop">display</span>: <span class="val">flex</span>;
+  <span class="prop">justify-content</span>: <span class="val">space-between</span>;
+  <span class="prop">align-items</span>: <span class="val">center</span>;
+  <span class="prop">gap</span>: <span class="val">var(--spacing)</span>;
+}
+
+<span class="com">/* CSS Grid */</span>
+<span class="htag">.grid</span> {
+  <span class="prop">display</span>: <span class="val">grid</span>;
+  <span class="prop">grid-template-columns</span>: <span class="val">repeat(3, 1fr)</span>;
+  <span class="prop">gap</span>: <span class="val">16px</span>;
+}
+
+<span class="com">/* Media query for mobile */</span>
+<span class="htag">@media</span> (<span class="prop">max-width</span>: <span class="val">768px</span>) {
+  <span class="htag">.grid</span> { <span class="prop">grid-template-columns</span>: <span class="val">1fr</span>; }
+}</pre>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px;">
+      <div class="card">
+        <div class="card-eyebrow">Demo — Box Model</div>
+        <h3 style="margin-bottom:12px;">Margin · Border · Padding · Content</h3>
+        <div class="box-model">
+          <div class="bm-outer">MARGIN
+            <div class="bm-mid">BORDER / PADDING
+              <div class="bm-inner">CONTENT</div>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:13px; color:#888; margin-top:12px;">The box model tripped me up at first. Every element has content, then padding around it, then a border, then margin pushing it away from neighbours. Once you see it like this it's obvious.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-eyebrow">Demo — Flexbox</div>
+        <h3>Flexible Box Layout</h3>
+        <div class="flex-demo">
+          <div class="flex-item fi-1">flex: 1</div>
+          <div class="flex-item fi-2">flex: 2</div>
+          <div class="flex-item fi-3">flex: 1</div>
+        </div>
+        <p style="font-size:13px; color:#888; margin-top:12px;">Setting <code>flex: 2</code> on the middle item means it takes up twice as much space as the others — no maths needed.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="cols-2 fade-up" style="margin-top:28px;">
+    <div class="card">
+      <div class="card-eyebrow">Demo — CSS Grid</div>
+      <h3 style="margin-bottom:12px;">Grid Layout</h3>
+      <div class="grid-demo">
+        <div class="gd-item">Col 1</div>
+        <div class="gd-item">Col 2</div>
+        <div class="gd-item">Col 3</div>
+        <div class="gd-item">Col 4</div>
+        <div class="gd-item gd-span2">Spans 2 cols</div>
+        <div class="gd-item">Col</div>
+        <div class="gd-item">Col</div>
+        <div class="gd-item gd-span3">Spans 3 columns</div>
+        <div class="gd-item">Col</div>
+      </div>
+      <p style="font-size:13px; color:#888; margin-top:12px;">Grid handles two dimensions at once. The <code>span</code> keyword lets items stretch across multiple columns — this is how magazine-style layouts work.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-eyebrow">Demo — CSS Animations</div>
+      <h3 style="margin-bottom:12px;">Keyframe Animations</h3>
+      <div class="anim-row">
+        <div class="anim-box a-pulse">Pulse</div>
+        <div class="anim-box a-spin">Spin</div>
+        <div class="anim-box a-bounce">Bounce</div>
+        <div class="anim-box a-fade">Fade</div>
+      </div>
+      <p style="font-size:13px; color:#888; margin-top:14px;">All four of these run purely in CSS — no JavaScript at all. <code>@keyframes</code> defines what the animation does, and the <code>animation</code> property says how long and how often to play it.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================ -->
+<!-- SECTION 4: BOOTSTRAP                             -->
+<!-- ================================================ -->
+<section id="bootstrap">
+  <div class="section-label">04</div>
+  <h2 class="section-title">Bootstrap<small>Building faster with a framework</small></h2>
+
+  <div class="cols-2 fade-up">
+    <div class="prose">
+      <p>Bootstrap is a CSS framework — basically a big stylesheet someone else wrote that you can drop into your project. Instead of writing buttons, navbars, or grids from scratch every time, you just add the right class names and Bootstrap handles the rest.</p>
+      <p>The part I find most useful is the <strong>12-column grid</strong>. You set how many columns each element takes at different screen sizes and the layout adjusts automatically. It made responsive design click for me in a way it hadn't before.</p>
+      <p>Bootstrap 5 is the version we've used — it dropped jQuery so there's no extra dependency, and utility classes like <code>d-flex</code>, <code>p-3</code>, and <code>text-center</code> mean you barely need to write custom CSS for basic layouts.</p>
+
+      <div class="code-wrap">
+        <div class="code-header">
+          <div class="code-dot"></div>
+          <div class="code-dot"></div>
+          <div class="code-dot"></div>
+          <span class="code-lang">Bootstrap 5</span>
+        </div>
+        <pre><span class="com">&lt;!-- 12-column responsive grid --&gt;</span>
+<span class="htag">&lt;div</span> <span class="attr">class</span>=<span class="str">"container"</span><span class="htag">&gt;</span>
+  <span class="htag">&lt;div</span> <span class="attr">class</span>=<span class="str">"row"</span><span class="htag">&gt;</span>
+    <span class="htag">&lt;div</span> <span class="attr">class</span>=<span class="str">"col-md-8"</span><span class="htag">&gt;</span>Main<span class="htag">&lt;/div&gt;</span>
+    <span class="htag">&lt;div</span> <span class="attr">class</span>=<span class="str">"col-md-4"</span><span class="htag">&gt;</span>Sidebar<span class="htag">&lt;/div&gt;</span>
+  <span class="htag">&lt;/div&gt;</span>
+<span class="htag">&lt;/div&gt;</span>
+
+<span class="com">&lt;!-- Utility classes — no custom CSS needed --&gt;</span>
+<span class="htag">&lt;div</span> <span class="attr">class</span>=<span class="str">"d-flex justify-content-between p-3"</span><span class="htag">&gt;</span>
+  <span class="htag">&lt;h5</span> <span class="attr">class</span>=<span class="str">"mb-0"</span><span class="htag">&gt;</span>Title<span class="htag">&lt;/h5&gt;</span>
+  <span class="htag">&lt;button</span> <span class="attr">class</span>=<span class="str">"btn btn-primary"</span><span class="htag">&gt;</span>Action<span class="htag">&lt;/button&gt;</span>
+<span class="htag">&lt;/div&gt;</span></pre>
+      </div>
+    </div>
+
+    <div>
+      <p style="font-size:13px; color:#999; margin-bottom:12px;">Bootstrap components — rendered live:</p>
+      <div class="demo-wrap">
+        <div class="demo-content">
+          <div class="bs-demo">
+            <div class="bs-nav">
+              <div class="bs-nav-brand">MyApp</div>
+              <div class="bs-nav-links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+              </div>
+            </div>
+            <div class="bs-grid" style="margin-top:12px;">
+              <div class="bs-col-8">
+                <strong>Main Content — col-8</strong>
+                <p>Takes 8 of 12 columns. On mobile it'd stack below the sidebar automatically.</p>
+              </div>
+              <div class="bs-col-4">
+                <strong>Sidebar — col-4</strong>
+                <p>4 columns. Together they add up to 12.</p>
+              </div>
+            </div>
+            <p style="font-size:12px; font-weight:700; color:#444; margin:10px 0 6px;">Buttons</p>
+            <div class="bs-btns">
+              <button class="bs-btn btn-p">Primary</button>
+              <button class="bs-btn btn-s">Success</button>
+              <button class="bs-btn btn-w">Warning</button>
+              <button class="bs-btn btn-d">Danger</button>
+              <button class="bs-btn btn-o">Outline</button>
+            </div>
+            <p style="font-size:12px; font-weight:700; color:#444; margin:8px 0 6px;">Badges &amp; Alerts</p>
+            <div class="bs-badges">
+              <span class="bs-badge badge-p">New</span>
+              <span class="bs-badge badge-s">Active</span>
+              <span class="bs-badge badge-d">3</span>
+            </div>
+            <div class="bs-alert alert-s">✓ Action completed successfully!</div>
+            <div class="bs-alert alert-w">⚠ Please review your settings.</div>
+            <div class="bs-alert alert-i">ℹ New features are available.</div>
+            <div class="bs-card">
+              <div class="bs-card-head">Card with form</div>
+              <div class="bs-card-body">
+                <input class="bs-input" type="email" placeholder="name@example.com">
+                <button class="btn-full">Subscribe</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cols-3 fade-up" style="margin-top:36px;">
+    <div class="card">
+      <div class="card-eyebrow">Why it helps</div>
+      <h3>Responsive Grid</h3>
+      <p>The 12-column grid saved me headaches. Write <code>col-md-6</code> and the element is half-width on medium screens and full-width on mobile — no media queries needed on your end.</p>
+    </div>
+    <div class="card">
+      <div class="card-eyebrow">Why it helps</div>
+      <h3>Utility Classes</h3>
+      <p>Instead of writing <code>margin-top: 16px</code> in a stylesheet, just type <code>mt-3</code> in the HTML. It feels odd at first but it's genuinely fast, especially for prototyping.</p>
+    </div>
+    <div class="card">
+      <div class="card-eyebrow">Why it helps</div>
+      <h3>JS Components</h3>
+      <p>Things like modals, dropdowns, and toasts that would take a while to build from scratch just work with Bootstrap. Add a <code>data-bs-toggle</code> attribute and it handles the rest.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================ -->
+<!-- SECTION 5: JAVASCRIPT                            -->
+<!-- ================================================ -->
+<section id="javascript">
+  <div class="section-label">05</div>
+  <h2 class="section-title">JavaScript<small>Where things start doing stuff</small></h2>
+
+  <div class="cols-2 fade-up">
+    <div class="prose">
+      <p>JavaScript is what makes a page actually respond to you. HTML and CSS are static — once the browser renders them, nothing changes unless JS steps in. It can listen for clicks, update the page, validate a form before it's submitted, fetch data in the background — all without reloading.</p>
+      <p>Modern JS (ES6+) added a lot of cleaner syntax. <strong>Arrow functions</strong> instead of writing <code>function()</code> every time, <strong>destructuring</strong> to pull values out of objects neatly, and <strong>async/await</strong> for handling API calls without callback chaos.</p>
+
+      <div class="code-wrap">
+        <div class="code-header">
+          <div class="code-dot"></div>
+          <div class="code-dot"></div>
+          <div class="code-dot"></div>
+          <span class="code-lang">ES6+ JavaScript</span>
+        </div>
+        <pre><span class="com">// Arrow function + destructuring</span>
+<span class="kw">const</span> <span class="fn">greet</span> = ({ <span class="val">name</span>, <span class="val">role</span> }) =>
+  <span class="str">`Hello, ${name}! You are a ${role}.`</span>;
+
+<span class="com">// Array methods — filter then map</span>
+<span class="kw">const</span> scores = [<span class="val">82</span>, <span class="val">91</span>, <span class="val">76</span>, <span class="val">88</span>];
+<span class="kw">const</span> passing = scores
+  .<span class="fn">filter</span>(s => s >= <span class="val">80</span>)
+  .<span class="fn">map</span>(s => <span class="str">`${s}%`</span>);
+<span class="com">// → ["82%", "91%", "88%"]</span>
+
+<span class="com">// DOM manipulation</span>
+<span class="kw">const</span> btn = document.<span class="fn">querySelector</span>(<span class="str">'#myBtn'</span>);
+btn.<span class="fn">addEventListener</span>(<span class="str">'click'</span>, () => {
+  document.<span class="fn">getElementById</span>(<span class="str">'output'</span>)
+    .textContent = <span class="str">'Clicked!'</span>;
+});
+
+<span class="com">// Fetch API (async/await)</span>
+<span class="kw">async function</span> <span class="fn">getData</span>() {
+  <span class="kw">const</span> res = <span class="kw">await</span> <span class="fn">fetch</span>(<span class="str">'/api/data'</span>);
+  <span class="kw">const</span> json = <span class="kw">await</span> res.<span class="fn">json</span>();
+  <span class="kw">return</span> json;
+}</pre>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:16px;">
+      <div class="card">
+        <div class="card-eyebrow">Key Concept</div>
+        <h3>DOM Manipulation</h3>
+        <p style="margin-bottom:12px;">The DOM is how JavaScript sees an HTML page — as a tree of elements it can reach in and modify. The pattern is always the same: select an element, listen for an event, then do something when it fires.</p>
+        <div class="code-wrap" style="margin:0;">
+          <div class="code-header">
+            <div class="code-dot"></div>
+            <div class="code-dot"></div>
+            <div class="code-dot"></div>
+          </div>
+          <pre style="padding:14px 16px; font-size:12px;"><span class="com">// Select → Listen → Modify</span>
+<span class="kw">const</span> el = document.<span class="fn">querySelector</span>(<span class="str">'.box'</span>);
+el.<span class="fn">addEventListener</span>(<span class="str">'click'</span>, () => {
+  el.style.<span class="prop">background</span> = <span class="str">'#d4a853'</span>;
+  el.textContent = <span class="str">'Clicked!'</span>;
+});</pre>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-eyebrow">Key Concept</div>
+        <h3>Functions &amp; Scope</h3>
+        <p>Functions in JS are treated like any other value — you can store them in variables, pass them into other functions, and return them. This is what makes things like <code>addEventListener</code> work so cleanly.</p>
+      </div>
+    </div>
+  </div>
+
+  <p style="font-size:13px; color:#999; margin-top:40px; margin-bottom:4px;">Five demos below — all written in vanilla JS, no libraries:</p>
+
+  <div class="js-demos fade-up">
+
+    <!-- Counter -->
+    <div class="js-box">
+      <div class="js-box-header">Counter — click events &amp; state</div>
+      <div class="js-box-body">
+        <div id="counter-num">0</div>
+        <div class="c-btns">
+          <button class="c-btn c-minus" onclick="updateCounter(-1)">− Less</button>
+          <button class="c-btn c-reset" onclick="updateCounter(0, true)">Reset</button>
+          <button class="c-btn c-plus"  onclick="updateCounter(1)">+ More</button>
+        </div>
+        <p class="js-note">A variable holds the count. Each button calls a function that updates it, then rewrites the DOM to show the new value.</p>
+      </div>
+    </div>
+
+    <!-- Color Mixer -->
+    <div class="js-box">
+      <div class="js-box-header">RGB Mixer — live input events</div>
+      <div class="js-box-body">
+        <div class="color-mixer">
+          <div class="slider-row">
+            <span class="slider-label s-r">R</span>
+            <input type="range" id="r-slider" min="0" max="255" value="90" oninput="updateColor()">
+            <span class="slider-val" id="r-val">90</span>
+          </div>
+          <div class="slider-row">
+            <span class="slider-label s-g">G</span>
+            <input type="range" id="g-slider" min="0" max="255" value="200" oninput="updateColor()">
+            <span class="slider-val" id="g-val">200</span>
+          </div>
+          <div class="slider-row">
+            <span class="slider-label s-b">B</span>
+            <input type="range" id="b-slider" min="0" max="255" value="200" oninput="updateColor()">
+            <span class="slider-val" id="b-val">200</span>
+          </div>
+          <div id="color-preview" style="background:rgb(90,200,200); color:#fff;">rgb(90, 200, 200)</div>
+        </div>
+        <p class="js-note">Every time a slider moves, JS reads the three values, builds an rgb() string, and updates the background in real time.</p>
+      </div>
+    </div>
+
+    <!-- To-Do List -->
+    <div class="js-box">
+      <div class="js-box-header">To-Do List — creating and removing elements</div>
+      <div class="js-box-body">
+        <div class="todo-row">
+          <input type="text" class="todo-input" id="todo-input" placeholder="Add a task..." onkeydown="if(event.key==='Enter') addTodo()">
+          <button class="todo-add" onclick="addTodo()">Add</button>
+        </div>
+        <ul id="todo-list">
+          <li class="todo-item" onclick="toggleTodo(this)">
+            <div class="todo-check">✓</div>
+            <span class="todo-txt">Learn HTML semantics</span>
+            <button class="todo-x" onclick="delTodo(event, this)">×</button>
+          </li>
+          <li class="todo-item done" onclick="toggleTodo(this)">
+            <div class="todo-check">✓</div>
+            <span class="todo-txt">Style with CSS</span>
+            <button class="todo-x" onclick="delTodo(event, this)">×</button>
+          </li>
+          <li class="todo-item" onclick="toggleTodo(this)">
+            <div class="todo-check"></div>
+            <span class="todo-txt">Master JavaScript</span>
+            <button class="todo-x" onclick="delTodo(event, this)">×</button>
+          </li>
+        </ul>
+        <p class="js-note">Typing and pressing Enter creates a new &lt;li&gt; element. Clicking toggles a class. The × removes the item from the DOM entirely.</p>
+      </div>
+    </div>
+
+    <!-- Calculator -->
+    <div class="js-box">
+      <div class="js-box-header">Calculator — basic operators</div>
+      <div class="js-box-body">
+        <div class="calc-screen" id="calc-screen">0</div>
+        <div class="calc-grid">
+          <button class="calc-btn calc-clear" onclick="calcClear()">C</button>
+          <button class="calc-btn calc-op" onclick="calcOp('/')">÷</button>
+          <button class="calc-btn calc-op" onclick="calcOp('*')">×</button>
+          <button class="calc-btn calc-op" onclick="calcBackspace()">⌫</button>
+
+          <button class="calc-btn" onclick="calcNum('7')">7</button>
+          <button class="calc-btn" onclick="calcNum('8')">8</button>
+          <button class="calc-btn" onclick="calcNum('9')">9</button>
+          <button class="calc-btn calc-op" onclick="calcOp('-')">−</button>
+
+          <button class="calc-btn" onclick="calcNum('4')">4</button>
+          <button class="calc-btn" onclick="calcNum('5')">5</button>
+          <button class="calc-btn" onclick="calcNum('6')">6</button>
+          <button class="calc-btn calc-op" onclick="calcOp('+')">+</button>
+
+          <button class="calc-btn" onclick="calcNum('1')">1</button>
+          <button class="calc-btn" onclick="calcNum('2')">2</button>
+          <button class="calc-btn" onclick="calcNum('3')">3</button>
+          <button class="calc-btn calc-equals" onclick="calcEquals()" rowspan="2">=</button>
+
+          <button class="calc-btn calc-zero" onclick="calcNum('0')">0</button>
+          <button class="calc-btn" onclick="calcNum('.')">.</button>
+        </div>
+        <p class="js-note">Each button press builds up a string of numbers and operators. The "=" button runs that string through JavaScript's own maths logic to work out the answer, rather than me writing the arithmetic by hand.</p>
+      </div>
+    </div>
+
+    <!-- Quiz -->
+    <div class="js-box">
+      <div class="js-box-header">JS Quiz — arrays, objects, and logic</div>
+      <div class="js-box-body">
+        <div id="quiz-container"></div>
+        <p class="js-note">The questions live in an array of objects. JS tracks which question you're on and your score in variables, then renders different HTML depending on what comes next.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <span>CET138 Full Stack Development — Assignment 1</span>
+  <span>Thanks for reading!</span>
+</footer>
+
+<!-- Link to external JS file -->
+<script src="main.js"></script>
+
+</body>
+</html>
